@@ -28,7 +28,8 @@
           "guias/plantillas-hsm",
           "guias/reportes-y-metricas",
           "guias/problemas-frecuentes",
-          "guias/convertir-cursos-con-claude"
+          "guias/convertir-cursos-con-claude",
+          "guias/flujos-de-ayuda-para-estudiantes"
         ]
       }
     ]
