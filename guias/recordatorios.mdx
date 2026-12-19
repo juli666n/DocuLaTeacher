@@ -1,0 +1,157 @@
+---
+title: "Guía: Recordatorios"
+---
+
+Con los recordatorios les mandas un mensaje por WhatsApp a los estudiantes que dejaron de avanzar en un curso. Cuando responden, retoman el curso justo donde iban o desde el punto que tú elijas.
+
+Ya tienes Recordatorios en tu dashboard: no tienes que activar nada.
+
+## **Antes de empezar**
+
+* Necesitas una plantilla aprobada por Meta. Puedes usar la plantilla por defecto o crear una propia con la guía [Crear una plantilla HSM](https://la-teacher.mintlify.site/guias/plantillas-hsm).  
+* Cada recordatorio entregado se cobra como un mensaje. Los que Meta rechaza o no entrega no se cobran.
+
+## **Entrar a Recordatorios**
+
+En el menú lateral, entra a **Recordatorios**. Ahí ves todos tus recordatorios:
+
+| Columna | Qué muestra |
+| ----- | ----- |
+| Nombre | El nombre que le pusiste |
+| Envíos | Cuántas veces lo has enviado |
+| Último envío | La fecha del último envío y cuántos estudiantes retomaron el curso de los que lo recibieron, por ejemplo "26 de 35" |
+
+Desde aquí puedes:
+
+* Crear uno con **Nuevo recordatorio**.  
+* Volver a enviar uno que ya tienes con **Nuevo envío**.  
+* Ver sus envíos y resultados con **Ver**.  
+* Buscar por nombre o filtrar por estado.
+
+![](/images/guias/recordatorios/image1.png)*Lista de recordatorios con los botones Nuevo recordatorio, Nuevo envío y Ver.*
+
+## **Crear un recordatorio**
+
+1. Toca **Nuevo recordatorio**.  
+2. Elige el **número de WhatsApp** desde el que sale.  
+3. Ponle un **nombre** que te ayude a reconocerlo, por ejemplo "Inactivos módulo 2".  
+4. Elige la **plantilla**. La plantilla por defecto saluda al estudiante por su nombre, le recuerda que su curso lo espera y trae un botón **Continuar**.  
+5. Revisa la **vista previa**: así le llega al estudiante. Debajo ves las variables que usa la plantilla, como el nombre.  
+6. Toca **Guardar y enviar** para hacer el primer envío de una vez, o **Guardar recordatorio** para enviarlo después.
+
+![](/images/guias/recordatorios/image2.png)
+
+*Formulario de nuevo recordatorio con la vista previa del mensaje.*
+
+## **Hacer un envío**
+
+Un recordatorio se puede enviar muchas veces, a distintos estudiantes. Cada envío se arma en la misma pantalla: llegas con **Guardar y enviar** al crearlo, o con **Nuevo envío** desde la lista.
+
+![](/images/guias/recordatorios/image3.png)*Botón Nuevo envío en un recordatorio que ya existe.*
+
+### **1\. Cómo reanudar**
+
+En **Punto de retorno**, elige desde dónde sigue el estudiante cuando responde:
+
+| Opción | Desde dónde retoma | Cuándo usarla |
+| ----- | ----- | ----- |
+| Última interacción en un curso | El último mensaje donde iba en el curso que elijas | Quieres traerlos de vuelta a un curso puntual |
+| Última interacción en cualquier curso | El último mensaje donde iba, sin importar el curso | No importa en qué curso esté cada uno |
+| Mensaje fijo | Un mensaje específico del curso que elijas | Todos deben retomar desde el mismo punto |
+| Inactivos de un curso | Donde quedó cada uno en ese curso | Quieres llegarles a quienes llevan un tiempo sin avanzar: eliges el curso y el periodo, y puedes agregar o quitar personas |
+| Última interacción en este número | El último mensaje donde iba en cualquier curso de ese número de WhatsApp | Tus cursos van encadenados y no sabes en cuál está cada estudiante |
+
+![](/images/guias/recordatorios/image4.png)
+
+*Opciones de Punto de retorno.*
+
+### **2\. A quiénes**
+
+Tienes tres formas de armar la lista de destinatarios:
+
+* **Filtrar:** busca entre tus estudiantes por cohorte, estado del contacto, última interacción, fecha de inscripción y progreso en el curso. Toca **Aplicar filtros** y a la derecha ves quiénes cumplen. En cada fila puedes excluir a un estudiante o cambiarle el mensaje desde el que retoma.  
+* **Subir Excel o CSV:** el archivo debe tener las columnas `country_code`, `cellphone` y `curso`, más las variables de la plantilla y del curso. Usa **Descargar ejemplo** para partir del formato correcto.  
+* **Agregar uno a uno:** agregas estudiantes a mano.
+
+![](/images/guias/recordatorios/image5.png)
+
+*Pantalla de envío: punto de retorno, filtros de destinatarios y modo de envío.*
+
+[/images/guias/recordatorios/image8.png](https://claude.ai/images/guias/recordatorios/image8.png)
+
+*Subir Excel o CSV, con las columnas que pide el archivo.*
+
+### **3\. Modo de envío**
+
+* **Inmediato:** toca **Enviar ahora** y sale de una vez.  
+* **Programado:** elige fecha y hora, revisa la zona horaria que aparece debajo y toca **Programar envío**.
+
+![](/images/guias/recordatorios/image6.png)
+
+*![](/images/guias/recordatorios/image7.png)*
+
+*Envío programado con fecha, hora y zona horaria.*
+
+## **Qué le llega al estudiante**
+
+El estudiante recibe la plantilla por WhatsApp, desde el número que elegiste. Con cualquier respuesta, no solo tocando el botón, retoma el curso desde el punto de retorno.
+
+## **Ver los resultados**
+
+En la lista, toca **Ver** en un recordatorio. Arriba ves su número, su plantilla y su estado, y los botones **Nuevo envío** y **Archivar recordatorio**. Debajo está el **historial de envíos**:
+
+| Columna | Qué muestra |
+| ----- | ----- |
+| Cómo reanudar | El punto de retorno de ese envío |
+| Modo | Inmediato o programado |
+| Resultados de envío | Enviados, entregados, leídos, reanudados y rechazados |
+| Estado | Cómo terminó el envío. "Parcialmente rechazado" quiere decir que Meta rechazó el mensaje para alguno de los estudiantes |
+| Fecha | Cuándo salió |
+
+![](/images/guias/recordatorios/image8.png)
+
+*Detalle de un recordatorio con su historial de envíos.*
+
+Toca **Ver detalle** para ver un envío por dentro. Arriba está el reporte:
+
+| Indicador | Qué mide |
+| ----- | ----- |
+| Entregado y leído | Cuántos lo recibieron y cuántos lo leyeron |
+| Interacción con el recordatorio | Cuántos respondieron o tocaron el botón |
+| Tasa de reactivación a 48 h | Cuántos avanzaron al menos un paso en el curso en las 48 horas siguientes |
+| Profundidad | Cuántos pasos avanzaron después del recordatorio (mediana) |
+| Tiempo a reactivación | Cuántas horas pasaron entre el envío y el primer avance (mediana) |
+
+Más abajo, en **Detalle de envíos**, ves a cada estudiante con su estado, cuándo lo leyó, cuándo retomó y el error, si lo hubo. Desde ahí puedes:
+
+* Tocar **Reenviar** para mandárselo otra vez a un estudiante.  
+* Filtrar por estado y tocar **Nuevo envío con estos** para mandárselo otra vez a ese grupo.
+
+![](/images/guias/recordatorios/image9.png)
+
+*Detalle de un envío con el reporte y la lista de estudiantes.*
+
+## **Ten en cuenta**
+
+* **Plantilla aprobada:** solo puedes usar plantillas aprobadas por Meta.  
+* **Cobro:** cada recordatorio entregado se cobra como un mensaje. Los rechazados o no entregados no se cobran.  
+* **Un recordatorio tiene una plantilla y un número:** si quieres cambiar alguno de los dos, crea otro recordatorio.  
+* **Cualquier respuesta sirve:** el estudiante no tiene que tocar el botón para retomar.  
+* **Leídos:** el número de leídos puede ser menor al real, porque hay quien desactiva la confirmación de lectura.  
+* **Envío programado:** sale a la hora que elijas, en la zona horaria que aparece debajo de la fecha.
+
+## **Preguntas frecuentes**
+
+**¿Tengo que activar algo?** No. Recordatorios ya está en tu dashboard.
+
+**¿Cuánto cuesta?** Cada recordatorio entregado cuenta como un mensaje.
+
+**¿Puedo enviar el mismo recordatorio a otros estudiantes?** Sí. Toca **Nuevo envío** en la lista o dentro del recordatorio.
+
+**¿Puedo cambiar la plantilla de un recordatorio?** No. Crea otro recordatorio con la plantilla nueva.
+
+**¿Qué significa "Rechazado"?** Que Meta no le entregó el mensaje a ese estudiante. Si hay un error, aparece en la columna Error del detalle del envío.
+
+**¿Qué hago con un recordatorio que ya no uso?** Archívalo con **Archivar recordatorio**.
+
+**¿Y si el estudiante responde otra cosa en vez de tocar Continuar?** Retoma igual: cualquier respuesta sirve.
